@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="100%" role="img" aria-label="Research Divisions - About Me">
+  <defs>
+    <linearGradient id="secBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#051016" />
+      <stop offset="100%" stop-color="#081C24" />
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0C2630" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#071820" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="accentCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="accentGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#00F5D4" />
+    </linearGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .spin-slow {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: spinCW 14s linear infinite;
+    }
+    .spin-rev {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: spinCCW 10s linear infinite;
+    }
+    @keyframes spinCW {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+    @keyframes spinCCW {
+      from { transform: rotate(360deg); }
+      to   { transform: rotate(0deg); }
+    }
+    .bar-breath-1 {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: barWave 4.5s ease-in-out infinite;
+    }
+    .bar-breath-2 {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: barWave 4.5s ease-in-out infinite;
+      animation-delay: -2.2s;
+    }
+    @keyframes barWave {
+      0%, 100% { transform: scaleX(0.76); opacity: 0.78; }
+      50%      { transform: scaleX(1.0); opacity: 1; }
+    }
+    .top-shimmer {
+      stroke-dasharray: 120 420;
+      animation: shimmerRun 4.8s linear infinite;
+    }
+    @keyframes shimmerRun {
+      from { stroke-dashoffset: 540; }
+      to   { stroke-dashoffset: 0; }
+    }
+    .core-pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: coreBeat 2.8s ease-in-out infinite;
+    }
+    @keyframes coreBeat {
+      0%, 100% { transform: scale(0.92); opacity: 0.85; }
+      50%      { transform: scale(1.16); opacity: 1; }
+    }
+  </style>
+
+  <!-- Outer Container -->
+  <rect x="1.5" y="1.5" width="1197" height="387" rx="18" fill="url(#secBg)" stroke="#123A44" stroke-width="1.5" />
+
+  <!-- Section Header -->
+  <text x="44" y="42" fill="#00F5D4" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="2.2">01 // RESEARCH DIVISIONS  ·  ABOUT ME</text>
+  <text x="44" y="76" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="27" font-weight="800">仕組みを解析し、遊びと自動化をデザインする</text>
+  <text x="44" y="106" fill="#9BC5C4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="14.5">Minecraft の Mod 制作（Fabric / Java）と、日常や開発を楽にする自動化スクリプト（Python）を中心に開発しています。</text>
+  <text x="44" y="128" fill="#7EA9A9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="14">ゲームの中の仕組みをいじって新しい遊び方を作ることと、繰り返し作業をコードで消していくことが好きです。</text>
+
+  <!-- Card 1: Minecraft Modding (Synthetic Worlds) -->
+  <g transform="translate(44, 152)">
+    <rect x="0" y="0" width="540" height="206" rx="14" fill="url(#cardBg)" stroke="#154A54" stroke-width="1.2" />
+    <line x1="16" y1="1.2" x2="524" y2="1.2" stroke="url(#accentCyan)" stroke-width="2.6" stroke-linecap="round" class="top-shimmer" filter="url(#softGlow)" />
+
+    <!-- Animated Bio-Voxel Emblem -->
+    <g transform="translate(44, 46)">
+      <circle cx="0" cy="0" r="26" fill="#08242D" stroke="#00F5D4" stroke-opacity="0.35" stroke-width="1.2" />
+      <polygon points="0,-18 16,-9 16,9 0,18 -16,9 -16,-9" fill="none" stroke="#00F5D4" stroke-width="1.6" class="spin-slow" filter="url(#softGlow)" />
+      <polygon points="0,-10 9,-5 9,5 0,10 -9,5 -9,-5" fill="#00F5D4" fill-opacity="0.25" stroke="#38BDF8" stroke-width="1.2" class="core-pulse" />
+    </g>
+
+    <text x="86" y="38" fill="#00F5D4" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">DIVISION 01 // SYNTHETIC WORLDS</text>
+    <text x="86" y="64" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="20" font-weight="700">Minecraft Modding</text>
+
+    <line x1="26" y1="86" x2="514" y2="86" stroke="#133C46" stroke-width="1" />
+
+    <circle cx="34" cy="112" r="3.2" fill="#00F5D4" />
+    <text x="48" y="117" fill="#D4F0EC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="14.5">Fabric を使った Mod 開発</text>
+
+    <circle cx="34" cy="140" r="3.2" fill="#38BDF8" />
+    <text x="48" y="145" fill="#D4F0EC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="14.5">Java によるゲームロジックの実装</text>
+
+    <circle cx="34" cy="168" r="3.2" fill="#10B981" />
+    <text x="48" y="173" fill="#D4F0EC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="14.5">「あったら面白い」を遊べる形にすること</text>
+
+    <!-- Animated Bio-Activity Bar -->
+    <rect x="26" y="188" width="488" height="4.5" rx="2.2" fill="#0B222A" />
+    <rect x="26" y="188" width="420" height="4.5" rx="2.2" fill="url(#accentCyan)" class="bar-breath-1" />
+  </g>
+
+  <!-- Card 2: Automation (Autonomous Pipelines) -->
+  <g transform="translate(616, 152)">
+    <rect x="0" y="0" width="540" height="206" rx="14" fill="url(#cardBg)" stroke="#154A54" stroke-width="1.2" />
+    <line x1="16" y1="1.2" x2="524" y2="1.2" stroke="url(#accentGreen)" stroke-width="2.6" stroke-linecap="round" class="top-shimmer" style="animation-delay: -2.4s" filter="url(#softGlow)" />
+
+    <!-- Animated Molecular Orbit Emblem -->
+    <g transform="translate(44, 46)">
+      <circle cx="0" cy="0" r="26" fill="#08242D" stroke="#10B981" stroke-opacity="0.35" stroke-width="1.2" />
+      <g class="spin-rev">
+        <ellipse cx="0" cy="0" rx="18" ry="8" fill="none" stroke="#10B981" stroke-width="1.4" />
+        <ellipse cx="0" cy="0" rx="18" ry="8" fill="none" stroke="#00F5D4" stroke-width="1.4" transform="rotate(60)" />
+        <ellipse cx="0" cy="0" rx="18" ry="8" fill="none" stroke="#34D399" stroke-width="1.4" transform="rotate(120)" />
+      </g>
+      <circle cx="0" cy="0" r="4.5" fill="#00F5D4" filter="url(#softGlow)" class="core-pulse" />
+    </g>
+
+    <text x="86" y="38" fill="#34D399" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">DIVISION 02 // AUTONOMOUS PIPELINES</text>
+    <text x="86" y="64" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="20" font-weight="700">Automation Engineering</text>
+
+    <line x1="26" y1="86" x2="514" y2="86" stroke="#133C46" stroke-width="1" />
+
+    <circle cx="34" cy="112" r="3.2" fill="#10B981" />
+    <text x="48" y="117" fill="#D4F0EC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="14.5">Python による自動化スクリプト</text>
+
+    <circle cx="34" cy="140" r="3.2" fill="#00F5D4" />
+    <text x="48" y="145" fill="#D4F0EC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="14.5">Linux 環境でのツール開発</text>
+
+    <circle cx="34" cy="168" r="3.2" fill="#38BDF8" />
+    <text x="48" y="173" fill="#D4F0EC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="14.5">小さな不便を、再利用できる仕組みに変えること</text>
+
+    <!-- Animated Bio-Activity Bar -->
+    <rect x="26" y="188" width="488" height="4.5" rx="2.2" fill="#0B222A" />
+    <rect x="26" y="188" width="446" height="4.5" rx="2.2" fill="url(#accentGreen)" class="bar-breath-2" />
+  </g>
+</svg>

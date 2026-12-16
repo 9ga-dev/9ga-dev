@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 175" width="100%" role="img" aria-label="9ga-dev Biotech Footer">
+  <defs>
+    <linearGradient id="ftBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040C10" />
+      <stop offset="50%" stop-color="#071B24" />
+      <stop offset="100%" stop-color="#040C10" />
+    </linearGradient>
+    <linearGradient id="mem1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.16" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0.16" />
+    </linearGradient>
+    <linearGradient id="mem2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.24" />
+      <stop offset="50%" stop-color="#00F5D4" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.24" />
+    </linearGradient>
+    <clipPath id="ftClip">
+      <rect x="1.5" y="1.5" width="1197" height="172" rx="18" />
+    </clipPath>
+    <filter id="spGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.2" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .wave-slow { animation: driftLeft 12s linear infinite; }
+    .wave-med  { animation: driftLeft 8.5s linear infinite; }
+    .wave-fast { animation: driftRight 10s linear infinite; }
+    @keyframes driftLeft {
+      from { transform: translateX(0px); }
+      to   { transform: translateX(-600px); }
+    }
+    @keyframes driftRight {
+      from { transform: translateX(-600px); }
+      to   { transform: translateX(0px); }
+    }
+    .spore {
+      animation: sporeRise 6.5s ease-in-out infinite;
+    }
+    @keyframes sporeRise {
+      0%   { transform: translateY(0px); opacity: 0; }
+      25%  { opacity: 0.8; }
+      80%  { opacity: 0.6; }
+      100% { transform: translateY(-110px); opacity: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#ftClip)">
+    <rect width="1200" height="175" fill="url(#ftBg)" />
+
+    <path d="M 0 180 L 0 96.0 L 0 96.0 L 20 98.9 L 40 101.7 L 60 104.2 L 80 106.4 L 100 108.1 L 120 109.3 L 140 109.9 L 160 109.9 L 180 109.3 L 200 108.1 L 220 106.4 L 240 104.2 L 260 101.7 L 280 98.9 L 300 96.0 L 320 93.1 L 340 90.3 L 360 87.8 L 380 85.6 L 400 83.9 L 420 82.7 L 440 82.1 L 460 82.1 L 480 82.7 L 500 83.9 L 520 85.6 L 540 87.8 L 560 90.3 L 580 93.1 L 600 96.0 L 620 98.9 L 640 101.7 L 660 104.2 L 680 106.4 L 700 108.1 L 720 109.3 L 740 109.9 L 760 109.9 L 780 109.3 L 800 108.1 L 820 106.4 L 840 104.2 L 860 101.7 L 880 98.9 L 900 96.0 L 920 93.1 L 940 90.3 L 960 87.8 L 980 85.6 L 1000 83.9 L 1020 82.7 L 1040 82.1 L 1060 82.1 L 1080 82.7 L 1100 83.9 L 1120 85.6 L 1140 87.8 L 1160 90.3 L 1180 93.1 L 1200 96.0 L 1220 98.9 L 1240 101.7 L 1260 104.2 L 1280 106.4 L 1300 108.1 L 1320 109.3 L 1340 109.9 L 1360 109.9 L 1380 109.3 L 1400 108.1 L 1420 106.4 L 1440 104.2 L 1460 101.7 L 1480 98.9 L 1500 96.0 L 1520 93.1 L 1540 90.3 L 1560 87.8 L 1580 85.6 L 1600 83.9 L 1620 82.7 L 1640 82.1 L 1660 82.1 L 1680 82.7 L 1700 83.9 L 1720 85.6 L 1740 87.8 L 1760 90.3 L 1780 93.1 L 1800 96.0 L 1820 98.9 L 1840 101.7 L 1860 104.2 L 1880 106.4 L 1900 108.1 L 1920 109.3 L 1940 109.9 L 1960 109.9 L 1980 109.3 L 2000 108.1 L 2020 106.4 L 2040 104.2 L 2060 101.7 L 2080 98.9 L 2100 96.0 L 2120 93.1 L 2140 90.3 L 2160 87.8 L 2180 85.6 L 2200 83.9 L 2220 82.7 L 2240 82.1 L 2260 82.1 L 2280 82.7 L 2300 83.9 L 2320 85.6 L 2340 87.8 L 2360 90.3 L 2380 93.1 L 2400 96.0 L 2400 180 Z" fill="url(#mem1)" class="wave-slow" />
+    <path d="M 0 180 L 0 124.7 L 0 124.7 L 20 124.0 L 40 122.8 L 60 121.2 L 80 119.3 L 100 117.2 L 120 114.9 L 140 112.6 L 160 110.4 L 180 108.3 L 200 106.5 L 220 105.0 L 240 103.9 L 260 103.2 L 280 103.0 L 300 103.3 L 320 104.0 L 340 105.2 L 360 106.8 L 380 108.7 L 400 110.8 L 420 113.1 L 440 115.4 L 460 117.6 L 480 119.7 L 500 121.5 L 520 123.0 L 540 124.1 L 560 124.8 L 580 125.0 L 600 124.7 L 620 124.0 L 640 122.8 L 660 121.2 L 680 119.3 L 700 117.2 L 720 114.9 L 740 112.6 L 760 110.4 L 780 108.3 L 800 106.5 L 820 105.0 L 840 103.9 L 860 103.2 L 880 103.0 L 900 103.3 L 920 104.0 L 940 105.2 L 960 106.8 L 980 108.7 L 1000 110.8 L 1020 113.1 L 1040 115.4 L 1060 117.6 L 1080 119.7 L 1100 121.5 L 1120 123.0 L 1140 124.1 L 1160 124.8 L 1180 125.0 L 1200 124.7 L 1220 124.0 L 1240 122.8 L 1260 121.2 L 1280 119.3 L 1300 117.2 L 1320 114.9 L 1340 112.6 L 1360 110.4 L 1380 108.3 L 1400 106.5 L 1420 105.0 L 1440 103.9 L 1460 103.2 L 1480 103.0 L 1500 103.3 L 1520 104.0 L 1540 105.2 L 1560 106.8 L 1580 108.7 L 1600 110.8 L 1620 113.1 L 1640 115.4 L 1660 117.6 L 1680 119.7 L 1700 121.5 L 1720 123.0 L 1740 124.1 L 1760 124.8 L 1780 125.0 L 1800 124.7 L 1820 124.0 L 1840 122.8 L 1860 121.2 L 1880 119.3 L 1900 117.2 L 1920 114.9 L 1940 112.6 L 1960 110.4 L 1980 108.3 L 2000 106.5 L 2020 105.0 L 2040 103.9 L 2060 103.2 L 2080 103.0 L 2100 103.3 L 2120 104.0 L 2140 105.2 L 2160 106.8 L 2180 108.7 L 2200 110.8 L 2220 113.1 L 2240 115.4 L 2260 117.6 L 2280 119.7 L 2300 121.5 L 2320 123.0 L 2340 124.1 L 2360 124.8 L 2380 125.0 L 2400 124.7 L 2400 180 Z" fill="url(#mem2)" class="wave-fast" />
+    <path d="M 0 180 L 0 128.5 L 0 128.5 L 20 127.0 L 40 125.8 L 60 124.9 L 80 124.3 L 100 124.0 L 120 124.1 L 140 124.5 L 160 125.2 L 180 126.3 L 200 127.6 L 220 129.0 L 240 130.6 L 260 132.3 L 280 134.0 L 300 135.5 L 320 137.0 L 340 138.2 L 360 139.1 L 380 139.7 L 400 140.0 L 420 139.9 L 440 139.5 L 460 138.8 L 480 137.7 L 500 136.4 L 520 135.0 L 540 133.4 L 560 131.7 L 580 130.0 L 600 128.5 L 620 127.0 L 640 125.8 L 660 124.9 L 680 124.3 L 700 124.0 L 720 124.1 L 740 124.5 L 760 125.2 L 780 126.3 L 800 127.6 L 820 129.0 L 840 130.6 L 860 132.3 L 880 134.0 L 900 135.5 L 920 137.0 L 940 138.2 L 960 139.1 L 980 139.7 L 1000 140.0 L 1020 139.9 L 1040 139.5 L 1060 138.8 L 1080 137.7 L 1100 136.4 L 1120 135.0 L 1140 133.4 L 1160 131.7 L 1180 130.0 L 1200 128.5 L 1220 127.0 L 1240 125.8 L 1260 124.9 L 1280 124.3 L 1300 124.0 L 1320 124.1 L 1340 124.5 L 1360 125.2 L 1380 126.3 L 1400 127.6 L 1420 129.0 L 1440 130.6 L 1460 132.3 L 1480 134.0 L 1500 135.5 L 1520 137.0 L 1540 138.2 L 1560 139.1 L 1580 139.7 L 1600 140.0 L 1620 139.9 L 1640 139.5 L 1660 138.8 L 1680 137.7 L 1700 136.4 L 1720 135.0 L 1740 133.4 L 1760 131.7 L 1780 130.0 L 1800 128.5 L 1820 127.0 L 1840 125.8 L 1860 124.9 L 1880 124.3 L 1900 124.0 L 1920 124.1 L 1940 124.5 L 1960 125.2 L 1980 126.3 L 2000 127.6 L 2020 129.0 L 2040 130.6 L 2060 132.3 L 2080 134.0 L 2100 135.5 L 2120 137.0 L 2140 138.2 L 2160 139.1 L 2180 139.7 L 2200 140.0 L 2220 139.9 L 2240 139.5 L 2260 138.8 L 2280 137.7 L 2300 136.4 L 2320 135.0 L 2340 133.4 L 2360 131.7 L 2380 130.0 L 2400 128.5 L 2400 180 Z" fill="#00F5D4" fill-opacity="0.14" class="wave-med" />
+
+    <!-- Rising luminescent spores -->
+    <circle cx="160" cy="155" r="2.6" fill="#00F5D4" filter="url(#spGlow)" class="spore" style="animation-delay: 0s" />
+    <circle cx="380" cy="162" r="2.2" fill="#34D399" filter="url(#spGlow)" class="spore" style="animation-delay: -1.8s" />
+    <circle cx="620" cy="158" r="3.0" fill="#38BDF8" filter="url(#spGlow)" class="spore" style="animation-delay: -3.2s" />
+    <circle cx="840" cy="160" r="2.4" fill="#00F5D4" filter="url(#spGlow)" class="spore" style="animation-delay: -4.6s" />
+    <circle cx="1040" cy="156" r="2.8" fill="#10B981" filter="url(#spGlow)" class="spore" style="animation-delay: -2.4s" />
+
+    <text x="600" y="64" text-anchor="middle" fill="#00F5D4" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="2.6">9GA-DEV // BIO-COMPUTING &amp; CREATIVE ENGINEERING</text>
+    <text x="600" y="96" text-anchor="middle" fill="#E6FAF7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="18" font-weight="600">Thanks for visiting the lab. Let's cultivate something playable.</text>
+    <text x="600" y="136" text-anchor="middle" fill="#7FB5B4" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="1.4">DESIGNED WITH LIVING SVG ANIMATIONS · POWERED BY CURIOSITY</text>
+  </g>
+
+  <rect x="1.5" y="1.5" width="1197" height="172" rx="18" fill="none" stroke="#14444F" stroke-width="1.5" />
+</svg>

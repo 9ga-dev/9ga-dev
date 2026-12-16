@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 60" width="100%" role="img" aria-label="Animated Bio Signal Divider">
+  <defs>
+    <linearGradient id="waveG1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#040C10" stop-opacity="0" />
+      <stop offset="20%" stop-color="#00F5D4" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.95" />
+      <stop offset="80%" stop-color="#10B981" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#040C10" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="waveG2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#040C10" stop-opacity="0" />
+      <stop offset="25%" stop-color="#10B981" stop-opacity="0.55" />
+      <stop offset="75%" stop-color="#00F5D4" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#040C10" stop-opacity="0" />
+    </linearGradient>
+    <filter id="pulseGlow" x="-20%" y="-80%" width="140%" height="260%">
+      <feGaussianBlur stdDeviation="2.4" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .signal-run {
+      stroke-dasharray: 130 220;
+      animation: signalFlow 4.2s linear infinite;
+    }
+    .signal-run-rev {
+      stroke-dasharray: 90 260;
+      animation: signalFlowRev 5.5s linear infinite;
+    }
+    @keyframes signalFlow {
+      from { stroke-dashoffset: 350; }
+      to   { stroke-dashoffset: 0; }
+    }
+    @keyframes signalFlowRev {
+      from { stroke-dashoffset: 0; }
+      to   { stroke-dashoffset: 350; }
+    }
+    .center-node {
+      animation: nodeBeat 2.4s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    @keyframes nodeBeat {
+      0%, 100% { transform: scale(1); opacity: 0.85; }
+      50%      { transform: scale(1.45); opacity: 1; }
+    }
+  </style>
+
+  <!-- Subtle base strands -->
+  <path d="M 0,30.0 L 15,34.0 L 30,37.6 L 45,40.5 L 60,42.4 L 75,43.0 L 90,42.4 L 105,40.5 L 120,37.6 L 135,34.0 L 150,30.0 L 165,26.0 L 180,22.4 L 195,19.5 L 210,17.6 L 225,17.0 L 240,17.6 L 255,19.5 L 270,22.4 L 285,26.0 L 300,30.0 L 315,34.0 L 330,37.6 L 345,40.5 L 360,42.4 L 375,43.0 L 390,42.4 L 405,40.5 L 420,37.6 L 435,34.0 L 450,30.0 L 465,26.0 L 480,22.4 L 495,19.5 L 510,17.6 L 525,17.0 L 540,17.6 L 555,19.5 L 570,22.4 L 585,26.0 L 600,30.0 L 615,34.0 L 630,37.6 L 645,40.5 L 660,42.4 L 675,43.0 L 690,42.4 L 705,40.5 L 720,37.6 L 735,34.0 L 750,30.0 L 765,26.0 L 780,22.4 L 795,19.5 L 810,17.6 L 825,17.0 L 840,17.6 L 855,19.5 L 870,22.4 L 885,26.0 L 900,30.0 L 915,34.0 L 930,37.6 L 945,40.5 L 960,42.4 L 975,43.0 L 990,42.4 L 1005,40.5 L 1020,37.6 L 1035,34.0 L 1050,30.0 L 1065,26.0 L 1080,22.4 L 1095,19.5 L 1110,17.6 L 1125,17.0 L 1140,17.6 L 1155,19.5 L 1170,22.4 L 1185,26.0 L 1200,30.0" fill="none" stroke="#0F3D3E" stroke-width="1.2" opacity="0.55" />
+  <path d="M 0,30.0 L 15,26.0 L 30,22.4 L 45,19.5 L 60,17.6 L 75,17.0 L 90,17.6 L 105,19.5 L 120,22.4 L 135,26.0 L 150,30.0 L 165,34.0 L 180,37.6 L 195,40.5 L 210,42.4 L 225,43.0 L 240,42.4 L 255,40.5 L 270,37.6 L 285,34.0 L 300,30.0 L 315,26.0 L 330,22.4 L 345,19.5 L 360,17.6 L 375,17.0 L 390,17.6 L 405,19.5 L 420,22.4 L 435,26.0 L 450,30.0 L 465,34.0 L 480,37.6 L 495,40.5 L 510,42.4 L 525,43.0 L 540,42.4 L 555,40.5 L 570,37.6 L 585,34.0 L 600,30.0 L 615,26.0 L 630,22.4 L 645,19.5 L 660,17.6 L 675,17.0 L 690,17.6 L 705,19.5 L 720,22.4 L 735,26.0 L 750,30.0 L 765,34.0 L 780,37.6 L 795,40.5 L 810,42.4 L 825,43.0 L 840,42.4 L 855,40.5 L 870,37.6 L 885,34.0 L 900,30.0 L 915,26.0 L 930,22.4 L 945,19.5 L 960,17.6 L 975,17.0 L 990,17.6 L 1005,19.5 L 1020,22.4 L 1035,26.0 L 1050,30.0 L 1065,34.0 L 1080,37.6 L 1095,40.5 L 1110,42.4 L 1125,43.0 L 1140,42.4 L 1155,40.5 L 1170,37.6 L 1185,34.0 L 1200,30.0" fill="none" stroke="#0F3D3E" stroke-width="1.2" opacity="0.45" />
+
+  <!-- Flowing bioluminescent pulses -->
+  <path d="M 0,30.0 L 15,34.0 L 30,37.6 L 45,40.5 L 60,42.4 L 75,43.0 L 90,42.4 L 105,40.5 L 120,37.6 L 135,34.0 L 150,30.0 L 165,26.0 L 180,22.4 L 195,19.5 L 210,17.6 L 225,17.0 L 240,17.6 L 255,19.5 L 270,22.4 L 285,26.0 L 300,30.0 L 315,34.0 L 330,37.6 L 345,40.5 L 360,42.4 L 375,43.0 L 390,42.4 L 405,40.5 L 420,37.6 L 435,34.0 L 450,30.0 L 465,26.0 L 480,22.4 L 495,19.5 L 510,17.6 L 525,17.0 L 540,17.6 L 555,19.5 L 570,22.4 L 585,26.0 L 600,30.0 L 615,34.0 L 630,37.6 L 645,40.5 L 660,42.4 L 675,43.0 L 690,42.4 L 705,40.5 L 720,37.6 L 735,34.0 L 750,30.0 L 765,26.0 L 780,22.4 L 795,19.5 L 810,17.6 L 825,17.0 L 840,17.6 L 855,19.5 L 870,22.4 L 885,26.0 L 900,30.0 L 915,34.0 L 930,37.6 L 945,40.5 L 960,42.4 L 975,43.0 L 990,42.4 L 1005,40.5 L 1020,37.6 L 1035,34.0 L 1050,30.0 L 1065,26.0 L 1080,22.4 L 1095,19.5 L 1110,17.6 L 1125,17.0 L 1140,17.6 L 1155,19.5 L 1170,22.4 L 1185,26.0 L 1200,30.0" fill="none" stroke="url(#waveG1)" stroke-width="2.4" stroke-linecap="round" filter="url(#pulseGlow)" class="signal-run" />
+  <path d="M 0,30.0 L 15,26.0 L 30,22.4 L 45,19.5 L 60,17.6 L 75,17.0 L 90,17.6 L 105,19.5 L 120,22.4 L 135,26.0 L 150,30.0 L 165,34.0 L 180,37.6 L 195,40.5 L 210,42.4 L 225,43.0 L 240,42.4 L 255,40.5 L 270,37.6 L 285,34.0 L 300,30.0 L 315,26.0 L 330,22.4 L 345,19.5 L 360,17.6 L 375,17.0 L 390,17.6 L 405,19.5 L 420,22.4 L 435,26.0 L 450,30.0 L 465,34.0 L 480,37.6 L 495,40.5 L 510,42.4 L 525,43.0 L 540,42.4 L 555,40.5 L 570,37.6 L 585,34.0 L 600,30.0 L 615,26.0 L 630,22.4 L 645,19.5 L 660,17.6 L 675,17.0 L 690,17.6 L 705,19.5 L 720,22.4 L 735,26.0 L 750,30.0 L 765,34.0 L 780,37.6 L 795,40.5 L 810,42.4 L 825,43.0 L 840,42.4 L 855,40.5 L 870,37.6 L 885,34.0 L 900,30.0 L 915,26.0 L 930,22.4 L 945,19.5 L 960,17.6 L 975,17.0 L 990,17.6 L 1005,19.5 L 1020,22.4 L 1035,26.0 L 1050,30.0 L 1065,34.0 L 1080,37.6 L 1095,40.5 L 1110,42.4 L 1125,43.0 L 1140,42.4 L 1155,40.5 L 1170,37.6 L 1185,34.0 L 1200,30.0" fill="none" stroke="url(#waveG2)" stroke-width="1.8" stroke-linecap="round" class="signal-run-rev" />
+
+  <!-- Intersection bio-nodes -->
+  <circle cx="300" cy="30" r="3.2" fill="#00F5D4" filter="url(#pulseGlow)" class="center-node" style="animation-delay: 0s" />
+  <circle cx="600" cy="30" r="4.0" fill="#38BDF8" filter="url(#pulseGlow)" class="center-node" style="animation-delay: 0.8s" />
+  <circle cx="900" cy="30" r="3.2" fill="#10B981" filter="url(#pulseGlow)" class="center-node" style="animation-delay: 1.6s" />
+</svg>

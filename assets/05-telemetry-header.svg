@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="100%" role="img" aria-label="Live Lab Telemetry Header">
+  <defs>
+    <linearGradient id="thBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#051117" />
+      <stop offset="50%" stop-color="#09212A" />
+      <stop offset="100%" stop-color="#051117" />
+    </linearGradient>
+    <filter id="ekgGlow" x="-10%" y="-60%" width="120%" height="220%">
+      <feGaussianBlur stdDeviation="2.5" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ekg-line {
+      stroke-dasharray: 220 340;
+      animation: ekgRun 3.2s linear infinite;
+    }
+    @keyframes ekgRun {
+      from { stroke-dashoffset: 560; }
+      to   { stroke-dashoffset: 0; }
+    }
+    .live-dot {
+      animation: liveBlink 1.8s ease-in-out infinite;
+    }
+    @keyframes liveBlink {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.25; }
+    }
+  </style>
+
+  <rect x="1.5" y="1.5" width="1197" height="97" rx="16" fill="url(#thBg)" stroke="#123A44" stroke-width="1.5" />
+
+  <text x="44" y="39" fill="#00F5D4" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="2.2">03 // LIVE LAB TELEMETRY  ·  GITHUB METRICS</text>
+  <text x="44" y="72" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="24" font-weight="800">リアルタイム活動ログ &amp; リポジトリ解析</text>
+
+  <!-- Animated ECG / Bio-Monitor on Right -->
+  <g transform="translate(760, 18)">
+    <rect x="0" y="0" width="396" height="64" rx="10" fill="#040D12" stroke="#14444F" stroke-width="1" />
+    <circle cx="22" cy="18" r="4" fill="#10B981" class="live-dot" />
+    <text x="34" y="22" fill="#6EE7B7" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.4">STREAMING // 9GA-DEV</text>
+    <path d="M 16 44 L 90 44 L 104 44 L 114 26 L 124 54 L 136 18 L 148 50 L 158 44 L 225 44 L 236 32 L 246 52 L 256 22 L 266 48 L 276 44 L 380 44"
+          fill="none" stroke="#0F3D3E" stroke-width="1.4" />
+    <path d="M 16 44 L 90 44 L 104 44 L 114 26 L 124 54 L 136 18 L 148 50 L 158 44 L 225 44 L 236 32 L 246 52 L 256 22 L 266 48 L 276 44 L 380 44"
+          fill="none" stroke="#00F5D4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" filter="url(#ekgGlow)" class="ekg-line" />
+  </g>
+</svg>

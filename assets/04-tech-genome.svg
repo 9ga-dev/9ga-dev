@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 295" width="100%" role="img" aria-label="Tech Stack Molecular Network">
+  <defs>
+    <linearGradient id="tgBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#051016" />
+      <stop offset="100%" stop-color="#081E27" />
+    </linearGradient>
+    <filter id="nodeGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.2" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .bond-pulse {
+      stroke-dasharray: 28 190;
+      animation: bondFlow 3.4s linear infinite;
+    }
+    @keyframes bondFlow {
+      from { stroke-dashoffset: 218; }
+      to   { stroke-dashoffset: 0; }
+    }
+    .ring-spin {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: orbitSpin 16s linear infinite;
+    }
+    @keyframes orbitSpin {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+    .mol-node {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: nodeFloat 4.2s ease-in-out infinite;
+    }
+    @keyframes nodeFloat {
+      0%, 100% { transform: translateY(0px); }
+      50%      { transform: translateY(-6px); }
+    }
+  </style>
+
+  <rect x="1.5" y="1.5" width="1197" height="292" rx="18" fill="url(#tgBg)" stroke="#123A44" stroke-width="1.5" />
+
+  <text x="44" y="42" fill="#00F5D4" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="2.2">02 // TECH GENOME  ·  MOLECULAR STACK</text>
+  <text x="44" y="74" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="25" font-weight="800">コア技術と開発エコシステム</text>
+
+  <!-- Animated Molecular Bonds -->
+    <path d="M 150 178 Q 262.5 144.0 375 146" fill="none" stroke="#144E58" stroke-width="1.6" opacity="0.45" />
+    <path d="M 150 178 Q 262.5 144.0 375 146" fill="none" stroke="#00F5D4" stroke-width="2.2" stroke-linecap="round" class="bond-pulse" style="animation-delay: 0.00s" opacity="0.45" />
+    <path d="M 375 146 Q 487.5 148.0 600 186" fill="none" stroke="#144E58" stroke-width="1.6" opacity="0.45" />
+    <path d="M 375 146 Q 487.5 148.0 600 186" fill="none" stroke="#00F5D4" stroke-width="2.2" stroke-linecap="round" class="bond-pulse" style="animation-delay: 0.65s" opacity="0.45" />
+    <path d="M 600 186 Q 712.5 148.0 825 146" fill="none" stroke="#144E58" stroke-width="1.6" opacity="0.45" />
+    <path d="M 600 186 Q 712.5 148.0 825 146" fill="none" stroke="#00F5D4" stroke-width="2.2" stroke-linecap="round" class="bond-pulse" style="animation-delay: 1.30s" opacity="0.45" />
+    <path d="M 825 146 Q 937.5 144.0 1050 178" fill="none" stroke="#144E58" stroke-width="1.6" opacity="0.45" />
+    <path d="M 825 146 Q 937.5 144.0 1050 178" fill="none" stroke="#00F5D4" stroke-width="2.2" stroke-linecap="round" class="bond-pulse" style="animation-delay: 1.95s" opacity="0.45" />
+    <path d="M 150 178 Q 375.0 218.0 600 186" fill="none" stroke="#144E58" stroke-width="1.6" opacity="0.22" />
+    <path d="M 150 178 Q 375.0 218.0 600 186" fill="none" stroke="#00F5D4" stroke-width="2.2" stroke-linecap="round" class="bond-pulse" style="animation-delay: 2.60s" opacity="0.22" />
+    <path d="M 600 186 Q 825.0 218.0 1050 178" fill="none" stroke="#144E58" stroke-width="1.6" opacity="0.22" />
+    <path d="M 600 186 Q 825.0 218.0 1050 178" fill="none" stroke="#00F5D4" stroke-width="2.2" stroke-linecap="round" class="bond-pulse" style="animation-delay: 3.25s" opacity="0.22" />
+
+  <!-- Animated Technology Nodes -->
+    <g class="mol-node" style="animation-delay: 0.0s">
+      <circle cx="150" cy="178" r="45" fill="none" stroke="#F59E0B" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="6 6" class="ring-spin" />
+      <polygon points="181.2,160.0 181.2,196.0 150.0,214.0 118.8,196.0 118.8,160.0 150.0,142.0" fill="#081F28" stroke="#F59E0B" stroke-width="2.2" filter="url(#nodeGlow)" />
+      <text x="150" y="184" text-anchor="middle" fill="#F59E0B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" font-weight="800">Jv</text>
+      <text x="150" y="238" text-anchor="middle" fill="#FFFFFF" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="700" letter-spacing="1.4">JAVA</text>
+      <text x="150" y="256" text-anchor="middle" fill="#7FB5B4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="12">Core Logic</text>
+    </g>
+    <g class="mol-node" style="animation-delay: 0.8s">
+      <circle cx="375" cy="146" r="45" fill="none" stroke="#38BDF8" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="6 6" class="ring-spin" />
+      <polygon points="406.2,128.0 406.2,164.0 375.0,182.0 343.8,164.0 343.8,128.0 375.0,110.0" fill="#081F28" stroke="#38BDF8" stroke-width="2.2" filter="url(#nodeGlow)" />
+      <text x="375" y="152" text-anchor="middle" fill="#38BDF8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" font-weight="800">Py</text>
+      <text x="375" y="206" text-anchor="middle" fill="#FFFFFF" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="700" letter-spacing="1.4">PYTHON</text>
+      <text x="375" y="224" text-anchor="middle" fill="#7FB5B4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="12">Automation</text>
+    </g>
+    <g class="mol-node" style="animation-delay: 1.6s">
+      <circle cx="600" cy="186" r="45" fill="none" stroke="#10B981" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="6 6" class="ring-spin" />
+      <polygon points="631.2,168.0 631.2,204.0 600.0,222.0 568.8,204.0 568.8,168.0 600.0,150.0" fill="#081F28" stroke="#10B981" stroke-width="2.2" filter="url(#nodeGlow)" />
+      <text x="600" y="192" text-anchor="middle" fill="#10B981" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" font-weight="800">Fb</text>
+      <text x="600" y="246" text-anchor="middle" fill="#FFFFFF" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="700" letter-spacing="1.4">FABRIC</text>
+      <text x="600" y="264" text-anchor="middle" fill="#7FB5B4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="12">Mod Loader</text>
+    </g>
+    <g class="mol-node" style="animation-delay: 2.4s">
+      <circle cx="825" cy="146" r="45" fill="none" stroke="#00F5D4" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="6 6" class="ring-spin" />
+      <polygon points="856.2,128.0 856.2,164.0 825.0,182.0 793.8,164.0 793.8,128.0 825.0,110.0" fill="#081F28" stroke="#00F5D4" stroke-width="2.2" filter="url(#nodeGlow)" />
+      <text x="825" y="152" text-anchor="middle" fill="#00F5D4" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" font-weight="800">Lx</text>
+      <text x="825" y="206" text-anchor="middle" fill="#FFFFFF" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="700" letter-spacing="1.4">LINUX</text>
+      <text x="825" y="224" text-anchor="middle" fill="#7FB5B4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="12">Environment</text>
+    </g>
+    <g class="mol-node" style="animation-delay: 3.2s">
+      <circle cx="1050" cy="178" r="45" fill="none" stroke="#A78BFA" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="6 6" class="ring-spin" />
+      <polygon points="1081.2,160.0 1081.2,196.0 1050.0,214.0 1018.8,196.0 1018.8,160.0 1050.0,142.0" fill="#081F28" stroke="#A78BFA" stroke-width="2.2" filter="url(#nodeGlow)" />
+      <text x="1050" y="184" text-anchor="middle" fill="#A78BFA" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" font-weight="800">Gh</text>
+      <text x="1050" y="238" text-anchor="middle" fill="#FFFFFF" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="700" letter-spacing="1.4">GITHUB</text>
+      <text x="1050" y="256" text-anchor="middle" fill="#7FB5B4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif" font-size="12">Workflow</text>
+    </g>
+</svg>
