@@ -3,5 +3,5 @@
 </p>
 
 <p align="center">
-  <a href="https://9ga-dev.github.io/anti-ability-demo/">▶ Play Demo: 2D Biochemistry RPG</a>
+  <a href="https://9ga-dev.github.io/">ポートフォリオサイト</a> | <a href="https://9ga-dev.github.io/anti-ability-demo/">2D生化学RPG デモ</a>
 </p>
